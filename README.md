@@ -20,7 +20,7 @@ Après environ 10 ans dans le paysagisme, je me suis reconverti dans le dévelop
 
 J'aime construire des produits complets, du front à la base de données, et y intégrer des **agents IA spécialisés avec des garde-fous**. Venant d'un métier de terrain, je suis habitué au travail d'équipe, à la rigueur et à la coordination.
 
-🎯 **Je recherche une alternance** de développeur junior fullstack / agentic IA, à **Toulouse**.
+🎯 **Je recherche une alternance** de développeur junior fullstack / agentic IA, en priorité à **Toulouse**.
 
 ## 💼 Expérience actuelle
 
